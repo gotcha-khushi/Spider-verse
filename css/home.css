@@ -1,0 +1,115 @@
+.home{
+    position: relative;
+    width:100%;
+    min-height:100vh;
+    isolation:isolate;
+    background:#090510;
+    display:flex;
+    align-items:center;
+}
+
+.hero-image {
+    display:block;
+    width:100%;
+    height:auto;
+    z-index: -2;
+}
+
+.hometitle-image{
+    display: block;
+    width: min(550px, 90%);
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 25px;
+}
+
+
+.home-overlay{
+    position:absolute;
+    inset:0;
+    z-index:-1;
+    background: linear-gradient(90deg,rgba(5,3,12,0.78) 0%, rgba(5,2,12,0.35)45%, rgba(5,3,12,0.05) 100%),
+                linear-gradient(0deg, rgba(5,3,12,0.55) 0%, transparent 35%);
+}
+
+
+.home-content {
+    position:absolute;
+    top:50%;
+    transform: translateY(-50%);
+    z-index:1;
+    width:min(650px, 85%);
+    margin-left:8%;
+}
+
+.home-label {
+    font-size: 0.8rem;
+    font-weight:700;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color:#e5c5ff;
+    margin-bottom: 24px;
+}
+
+
+.home-description{
+    max-width:380px;
+    font-size: clamp(0.95rem,1.5vw,1.15rem);
+    line-height: 1.7;
+    color: rgba(255,255,255,0.85);
+
+
+}
+
+.home-enter{
+    display:inline-block;
+    margin-top:38px;
+    padding-bottom: 9px;
+    color:white;
+    font-size: 0.85rem;
+    font-weight:800;
+    letter-spacing:2px;
+    text-decoration:none;
+    text-decoration:2px solid #ed174c;
+    transition: color 0.25 ease, border-color 0.25s ease;
+}
+
+.home-enter:hover {
+    color: #00d9ff;
+    border-color:#00d9ff;
+}
+
+.home-scroll{
+    position:absolute;
+    bottom: 35px;
+    left:50%;
+    transform: translate(-50%);
+    font-size:0.7rem;
+    letter-spacing: 3px;
+    color:rgba(255,255,255,0.7);
+    text-transform:uppercase;
+}
+
+@media (max-width:768px){
+    .home-content {
+        width:85%;
+        margin-left: 7%;
+    }
+
+    .home-title{
+        font-size: clamp(3.5rem,16vw, 6rem);
+        letter-spacing: -3px;
+    }
+
+    .home-overlay{
+        background: linear-gradient(90deg, rgba(5,3,12,0.75), rgba(5,3,12,0.25));
+
+    }
+
+    .home-scroll {
+        bottom:22px;
+
+    }
+}
+
+
