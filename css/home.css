@@ -1,3 +1,11 @@
+@font-face {
+    font-family: "Jost";
+    src: url("../fonts/Jost/static/Jost-Regular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
 .home{
     position: relative;
     width:100%;
@@ -16,11 +24,15 @@
 }
 
 .hometitle-image{
+    position: absolute;
+    top: clamp(16px, 4vh, 40px);
+    left: clamp(16px, 4vw, 48px);
     display: block;
-    width: min(550px, 90%);
+    width: min(570px, 85vw);
     height: auto;
     object-fit: contain;
-    margin-bottom: 25px;
+    margin: 0;
+    z-index: 1;
 }
 
 
@@ -79,22 +91,10 @@
     border-color:#00d9ff;
 }
 
-.home-scroll{
-    position:absolute;
-    bottom: 35px;
-    left:50%;
-    transform: translate(-50%);
-    z-index:2;
-    font-size:0.7rem;
-    letter-spacing: 3px;
-    color:rgba(255,255,255,0.7);
-    text-transform:uppercase;
-}
-
 @media (max-width:768px){
     .home-content {
         width:85%;
-        margin-left: 7%;
+        margin-left:7%;
     }
 
     .home-title{
@@ -107,25 +107,56 @@
 
     }
 
-    .home-scroll {
-        bottom:22px;
+}
 
-    }
+.hero-section {
+    padding: clamp(28px, 5vh, 56px) 6% 40px;
+}
+
+.hero-footer {
+    max-width:70ch;
+    margin:0 auto;
+    font-family:"Jost", sans-serif;
+    font-size:clamp(1.125rem, 2vw, 1.5rem);
+    line-height:1.6;
+    text-align:center;
 }
 
 .character-section {
     width:100%;
     padding:50px 4% 90px;
-    background: #090510;
+    background:linear-gradient(180deg, #090510 0%, rgba(9, 5, 16, 0) 8%, rgba(9, 5, 16, 0) 88%, #090510 100%),
+               radial-gradient(ellipse 70% 58% at 50% 45%, #342357 0%, #24173e 65%, #090510 100%);
     display: flex;
+    flex-direction: column;
+    align-items: center;
     justify-content: center;
+}
+
+.character-title {
+    margin-bottom: 8px;
+    color: #ffffff;
+    font-family: "Jost", sans-serif;
+    font-size: clamp(1.75rem, 4vw, 3rem);
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.character-subtitle {
+    margin: 0 0 28px;
+    color: rgba(255, 255, 255, 0.78);
+    font-family: "Jost", sans-serif;
+    font-size: clamp(1.2rem, 2vw, 1.5rem);
+    text-align: center;
 }
 
 .comic-page {
     position:relative;
     width: min(100%,1100px);
     aspect-ratio: 5/8;
-    background: #ffffff;
+    background:transparent;
 }
 
 .comic-borders{
@@ -139,14 +170,14 @@
 
 .comic-borders polygon{
     fill: none;
-    stroke: #000000;
-    stroke-width: 0.7;
+    stroke: #140b24;
+    stroke-width: 0.35;
     stroke-linejoin: miter;
 }
 
 .panel {
     position:absolute;
-    background-color: #ffffff;
+    background-color: transparent;
     overflow:hidden;
     z-index:1;
 }
@@ -170,6 +201,14 @@
     object-position: bottom center;
     transform-origin: bottom center;
     z-index: 2;
+}
+
+.miles-character {
+    transform: translate(-2%, 1%) scale(0.98);
+}
+
+.cat-character {
+    transform: translateY(29%) scale(1.5);
 }
 
 .panel-number {
