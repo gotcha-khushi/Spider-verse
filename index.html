@@ -1,102 +1,109 @@
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <title>Spider-verse | Enter the Multiverse</title>
+            <title>Spider-verse | Enter the Multiverse</title>
 
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="stylesheet" href="css/home.css">
+            <link rel="stylesheet" href="css/style.css">
+            <link rel="stylesheet" href="css/home.css">
 
-        <meta name="description" content="Explore the Spider-verse. Meet the Spider-People.">
-    </head>
+            <meta name="description" content="Explore the Spider-verse. Meet the Spider-People.">
+        </head>
 
-    <body>
-        <main>
-            <section class="home" id="home-section">
+        <body class="is-loading">
+            <div class="loader" id="loader" role="status" aria-label="Loading Spider-Verse">
 
-                <img src="%BASE_URL%assets/miles_floating.png" alt="home page" class="hero-image">
-
-                <div class="home-overlay"></div>
-
-                <video class="hometitle-image" autoplay muted loop playsinline aria-hidden="true">
+                <video class="loader-video" id="loader-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
                     <source src="%BASE_URL%assets/spiderverse-title.webm" type="video/webm">
                 </video>
 
-                <div class="home-content">
-                </div>
+            </div>
+            <main aria-busy="true">
+                <section class="home" id="home-section">
 
-            </section>
+                    <img src="%BASE_URL%assets/miles_floating.png" alt="home page" class="hero-image">
 
-            <section id="hero" class="hero-section">
-                <div class="hero-footer">
-                    <span>Across countless dimensions, every Spider-Person has a story of their own. Take a peek into their worlds, meet the faces behind the masks, and find your place in the Spider-Verse.</span>
-                </div>
-            </section>
+                    <div class="home-overlay"></div>
 
-            <section id="characters" class="character-section">
-                <h2 class="character-title">Enter the Spider-Verse</h2>
-                <p class="character-subtitle">Every universe has a Spider-Man. Four worlds, one web connecting them all.</p>
-                <div class="comic-page">
-                    <div class="panel panel-1">
-                        <img src="%BASE_URL%assets/earth/milesworld.jpg" alt="Earth-1610" class="panel-earth">
-                        <img src="%BASE_URL%assets/characters/miles.png" alt="Miles Morales" class="panel-char miles-character">
-                        <!-- <span class="panel-number">1</span> -->
-                    </div>
-                    <div class="panel panel-2">
-                        <img src="%BASE_URL%assets/earth/gwenworld.png" alt="Earth-65" class="panel-earth">
-                        <img src="%BASE_URL%assets/characters/gwen.png" alt="Gwen Stacy" class="panel-char">
-                        <!-- <span class="panel-number">2</span> -->
-                    </div>
-                    <div class="panel panel-3">
-                        <img src="%BASE_URL%assets/earth/pavitraworld.png" alt="Pavitra's world" class="panel-earth">
-                        <img src="%BASE_URL%assets/characters/pavitra.png" alt="Pavitra Prabhakar" class="panel-char">
-                        <!-- <span class="panel-number">3</span> -->
-                    </div>
-                    <div class="panel panel-4">
-                        <img src="%BASE_URL%assets/earth/hobieworld.png" alt="Hobie's world" class="panel-earth">
-                        <img src="%BASE_URL%assets/characters/hobie.png" alt="Hobie Brown" class="panel-char">
-                        <!-- <span class="panel-number">4</span> -->
+                    <video class="hometitle-image" autoplay muted loop playsinline aria-hidden="true">
+                        <source src="%BASE_URL%assets/spiderverse-title.webm" type="video/webm">
+                    </video>
+
+                    <div class="home-content">
                     </div>
 
-                    <div class="panel panel-5">
-                        <img src="%BASE_URL%assets/earth/spidercatworld.png" alt="cat's world" class="panel-earth">
-                        <img src="%BASE_URL%assets/characters/cat.png" alt="spider cat" class="panel-char cat-character">
-                        <!-- <span class="panel-number">5</span> -->
+                </section>
+
+                <section id="hero" class="hero-section">
+                    <div class="hero-footer">
+                        <span>Across countless dimensions, every Spider-Person has a story of their own. Take a peek into their worlds, meet the faces behind the masks, and find your place in the Spider-Verse.</span>
                     </div>
-                    <div class="panel panel-6"><!-- <span class="panel-number">6</span> --></div>
-                    <div class="panel panel-7"><!-- <span class="panel-number">7</span> --></div>
-                    <div class="panel panel-8"><!-- <span class="panel-number">8</span> --></div>
-                    <div class="panel panel-9"><!-- <span class="panel-number">9</span> --></div>
-                    <div class="panel panel-10"><!-- <span class="panel-number">10</span> --></div>
-                    <div class="panel panel-11"><!-- <span class="panel-number">11</span> --></div>
+                </section>
+
+                <section id="characters" class="character-section">
+                    <h2 class="character-title">Enter the Spider-Verse</h2>
+                    <p class="character-subtitle">Every universe has a Spider-Man. Four worlds, one web connecting them all.</p>
+                    <div class="comic-page">
+                        <div class="panel panel-1">
+                            <img src="%BASE_URL%assets/earth/milesworld.jpg" alt="Earth-1610" class="panel-earth">
+                            <img src="%BASE_URL%assets/characters/miles.png" alt="Miles Morales" class="panel-char miles-character">
+                            <!-- <span class="panel-number">1</span> -->
+                        </div>
+                        <div class="panel panel-2">
+                            <img src="%BASE_URL%assets/earth/gwenworld.png" alt="Earth-65" class="panel-earth">
+                            <img src="%BASE_URL%assets/characters/gwen.png" alt="Gwen Stacy" class="panel-char">
+                            <!-- <span class="panel-number">2</span> -->
+                        </div>
+                        <div class="panel panel-3">
+                            <img src="%BASE_URL%assets/earth/pavitraworld.png" alt="Pavitra's world" class="panel-earth">
+                            <img src="%BASE_URL%assets/characters/pavitra.png" alt="Pavitra Prabhakar" class="panel-char">
+                            <!-- <span class="panel-number">3</span> -->
+                        </div>
+                        <div class="panel panel-4">
+                            <img src="%BASE_URL%assets/earth/hobieworld.png" alt="Hobie's world" class="panel-earth">
+                            <img src="%BASE_URL%assets/characters/hobie.png" alt="Hobie Brown" class="panel-char">
+                            <!-- <span class="panel-number">4</span> -->
+                        </div>
+
+                        <div class="panel panel-5">
+                            <img src="%BASE_URL%assets/earth/spidercatworld.png" alt="cat's world" class="panel-earth">
+                            <img src="%BASE_URL%assets/characters/cat.png" alt="spider cat" class="panel-char cat-character">
+                            <!-- <span class="panel-number">5</span> -->
+                        </div>
+                        <div class="panel panel-6"><!-- <span class="panel-number">6</span> --></div>
+                        <div class="panel panel-7"><!-- <span class="panel-number">7</span> --></div>
+                        <div class="panel panel-8"><!-- <span class="panel-number">8</span> --></div>
+                        <div class="panel panel-9"><!-- <span class="panel-number">9</span> --></div>
+                        <div class="panel panel-10"><!-- <span class="panel-number">10</span> --></div>
+                        <div class="panel panel-11"><!-- <span class="panel-number">11</span> --></div>
 
 
-                    <svg class="comic-borders" viewBox="0 0 100 160" aria-hidden="true">
-                        <polygon points="1.5,1.5 55.7,1.5 47.4,39.1 1.5,54.3"/>
-                        <polygon points="57.7,1.5 98.5,1.5 98.5,28.7 50.2,35.6" />
-                        <polygon points="1.5,56.3 47.0,41.2 37.2,86.0 1.5,86.0" />
-                        <polygon points="49.8,37.7 98.5,30.7 98.5,68.8 44.7,61.2" />
-                        <polygon points="44.2,63.1 98.5,70.8 98.5,86.0 39.2,86.0" />
-                        <polygon points="1.5,88.0 27.2,88.0 34.4,123.2 1.5,130.6" />
-                        <polygon points="29.2,88.0 71.3,88.0 64.6,134.8 37.7,129.2" />
-                        <polygon points="73.4,88.0 98.5,88.0 98.5,136.9 66.6,135.1" />
-                        <polygon points="1.5,132.7 34.8,125.2 41.7,158.5 1.5,158.5" />
-                        <polygon points="38.1,131.3 64.3,136.8 61.2,158.5 43.7,158.5" />
-                        <polygon points="66.3,137.1 98.5,138.9 98.5,158.5 63.2,158.5" />
-                    </svg>
-                </div>
-            </section>
+                        <svg class="comic-borders" viewBox="0 0 100 160" aria-hidden="true">
+                            <polygon points="1.5,1.5 55.7,1.5 47.4,39.1 1.5,54.3"/>
+                            <polygon points="57.7,1.5 98.5,1.5 98.5,28.7 50.2,35.6" />
+                            <polygon points="1.5,56.3 47.0,41.2 37.2,86.0 1.5,86.0" />
+                            <polygon points="49.8,37.7 98.5,30.7 98.5,68.8 44.7,61.2" />
+                            <polygon points="44.2,63.1 98.5,70.8 98.5,86.0 39.2,86.0" />
+                            <polygon points="1.5,88.0 27.2,88.0 34.4,123.2 1.5,130.6" />
+                            <polygon points="29.2,88.0 71.3,88.0 64.6,134.8 37.7,129.2" />
+                            <polygon points="73.4,88.0 98.5,88.0 98.5,136.9 66.6,135.1" />
+                            <polygon points="1.5,132.7 34.8,125.2 41.7,158.5 1.5,158.5" />
+                            <polygon points="38.1,131.3 64.3,136.8 61.2,158.5 43.7,158.5" />
+                            <polygon points="66.3,137.1 98.5,138.9 98.5,158.5 63.2,158.5" />
+                        </svg>
+                    </div>
+                </section>
 
-            <!-- Quiz temporarily hidden:
-            <section id="quiz" class="quiz-section">
-                <h2>WHO ARE YOU IN SPIDERVERSE?</h2>
-            </section>
-            -->
+                <!-- Quiz temporarily hidden:
+                <section id="quiz" class="quiz-section">
+                    <h2>WHO ARE YOU IN SPIDERVERSE?</h2>
+                </section>
+                -->
 
-        </main>
-        
-        <script type="module" src="js/main.js"></script>
-    </body>
-</html>
+            </main>
+
+            <script type="module" src="js/main.js"></script>
+        </body>
+    </html>
