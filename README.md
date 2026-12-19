@@ -12,25 +12,6 @@ I wanted to create something that captures a little bit of that feeling. So I de
 
 I went with a comic-book-inspired layout to make the experience feel closer to reading a Spider-Verse comic rather than browsing a regular movie website.
 
-## Features
-
-- Spider-Verse-inspired landing page.
-- Comic-book-style layout with custom-shaped panels.
-- Character artwork and different universe backgrounds.
-- Visual design inspired by the movies.
-
-## Built With
-
-- HTML
-- CSS
-- JavaScript
-- Vite
-
-## Current Status
-
-**Incomplete — development stopped at the end of the ticket program.**
-
-I couldn't finish the website before the program ended today. Some planned sections, interactions and features are still missing.
 
 I had more ideas for this project, but I had to stop where I was when the program deadline arrived. The current version is what I managed to build during the program.
 
