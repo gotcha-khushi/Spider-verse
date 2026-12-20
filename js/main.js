@@ -29,10 +29,14 @@ const loadTasks = [
 ];
 
 const minimumDisplayTime = 6000;
+const readinessTimeout = 10000;
 const loaderStartedAt = performance.now();
 let pageIsReady = false;
 
-Promise.all(loadTasks).then(() => {
+Promise.race([
+    Promise.all(loadTasks),
+    new Promise((resolve) => window.setTimeout(resolve, readinessTimeout))
+]).then(() => {
     pageIsReady = true;
 });
 
