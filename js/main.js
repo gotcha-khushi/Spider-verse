@@ -7,6 +7,7 @@ const loadingProgress = document.querySelector(".loading-progress");
 const comicPage = document.querySelector(".comic-page");
 const characterImages = Array.from(document.querySelectorAll(".panel-char"));
 const characterAlphaMaps = new WeakMap();
+const characterStates = new WeakMap();
 let hoveredCharacter = null;
 
 const prepareCharacterAlphaMap = (image) => {
@@ -109,22 +110,66 @@ const isOpaqueCharacterPixel = (image, clientX, clientY) => {
     return alphaMap.alpha[pixelY * alphaMap.width + pixelX] >= 16;
 };
 
+const animateCharacterScale = (image, targetScale) => {
+    const state = characterStates.get(image);
+    const currentScale = parseFloat(getComputedStyle(image).scale) || 1;
+    state.animation?.cancel();
+    state.animation = null;
+
+    if (Math.abs(currentScale - targetScale) < 0.001) {
+        state.phase = targetScale > 1 ? "enlarged" : "idle";
+        return;
+    }
+
+    state.phase = targetScale > currentScale ? "growing" : "shrinking";
+    const animation = image.animate(
+        [{ scale: String(currentScale) }, { scale: String(targetScale) }],
+        {
+            duration: 350,
+            easing: targetScale > currentScale ? "ease-out" : "ease-in",
+            fill: "forwards"
+        }
+    );
+    state.animation = animation;
+
+    animation.addEventListener("finish", () => {
+        if (state.animation !== animation) return;
+
+        state.phase = targetScale > 1 ? "enlarged" : "idle";
+        if (targetScale > 1 && !state.hovered) {
+            animateCharacterScale(image, 1);
+        }
+    }, { once: true });
+};
+
 const setHoveredCharacter = (image) => {
     if (hoveredCharacter === image) return;
 
-    hoveredCharacter = image;
-    if (!image || image.classList.contains("is-growing")) return;
+    if (hoveredCharacter) {
+        const previousState = characterStates.get(hoveredCharacter);
+        previousState.hovered = false;
+        if (previousState.phase === "enlarged") {
+            animateCharacterScale(hoveredCharacter, 1);
+        }
+    }
 
-    image.classList.add("is-growing");
+    hoveredCharacter = image;
+    if (!image) return;
+
+    const state = characterStates.get(image);
+    state.hovered = true;
+    if (state.phase === "idle" || state.phase === "shrinking") {
+        animateCharacterScale(image, 1.04);
+    }
 };
 
 characterImages.forEach((image) => {
-    image.addEventListener("load", () => prepareCharacterAlphaMap(image), { once: true });
-    image.addEventListener("animationend", (event) => {
-        if (event.animationName === "character-grow") {
-            image.classList.remove("is-growing");
-        }
+    characterStates.set(image, {
+        hovered: false,
+        phase: "idle",
+        animation: null
     });
+    image.addEventListener("load", () => prepareCharacterAlphaMap(image), { once: true });
     prepareCharacterAlphaMap(image);
 });
 
