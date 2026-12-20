@@ -335,10 +335,32 @@
     clip-path:polygon(0% 0%,100% 20.2%,88.2% 100%,21.4% 100%);
 }
 
+.panel-10 .panel-earth {
+    object-position: 54% 48%;
+}
+
+.panel-10 .panel-char {
+    transform: translate(-2%, -2%) scale(1.1);
+}
+
 .panel-11{
     left:63.2%;
     top:85.69%;
     width:35.3%;
     height:13.38%;
+    z-index: 10;
     clip-path: polygon(8.8% 0%,100% 8.4%, 100% 100%,0% 100%);
+}
+
+.panel-11 .panel-earth {
+    object-position: 50% 50%;
+}
+
+.panel-11 .panel-char {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transform: none;
 }
