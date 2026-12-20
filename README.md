@@ -1,8 +1,12 @@
 # Spider-Verse | Enter the Multiverse
 
-A fan-made website inspired by the **Spider-Verse** movies.
+A fan-made, comic-book-inspired website based on the *Spider-Verse* movies.
 
-[**Live Website**](https://gotcha-khushi.github.io/Spider-verse/)
+[**Visit the live website →**](https://gotcha-khushi.github.io/Spider-verse/)
+
+## Screenshot
+<img width="2554" height="1486" alt="image" src="https://github.com/user-attachments/assets/e9020ed6-4636-454d-9d66-96d66bb80bfd" />
+
 
 ## About
 
@@ -12,11 +16,66 @@ I wanted to create something that captures a little bit of that feeling. So I de
 
 I went with a comic-book-inspired layout to make the experience feel closer to reading a Spider-Verse comic rather than browsing a regular movie website.
 
+This is my first ship for this website and I'm planning to add more features to keep developing. There's still a lot I'd like to add, improve and experiment with as I continue working on it.
 
-I had more ideas for this project, but I had to stop where I was when the program deadline arrived. The current version is what I managed to build during the program.
+## Built with
+
+- HTML
+- CSS
+- JavaScript
+- Vite
+
+## Run locally
+
+You'll need [Node.js](https://nodejs.org/) and npm installed.
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/gotcha-khushi/Spider-verse.git
+   ```
+
+2. Navigate into the project:
+
+   ```bash
+   cd Spider-verse
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+   Open the local URL printed in your terminal.
+
+### Build for production
+
+```bash
+npm run build
+```
+
+To preview the production build locally:
+
+```bash
+npm run preview
+```
+
+## AI disclosure
+
+AI tools were used only to upscale the resolution of some images. The website's code, design and implementation were done by me.
 
 ## Credits
 
-Inspired by *Spider-Man: Into the Spider-Verse* and *Spider-Man: Across the Spider-Verse*.
+Inspired by:
 
-This is an unofficial fan-made project. Spider-Man and all related characters belong to their respective owners.
+- *Spider-Man: Into the Spider-Verse*
+- *Spider-Man: Across the Spider-Verse*
+
+This is an unofficial fan-made project. Spider-Man and all related characters and intellectual property belong to their respective owners. This project is not affiliated with or endorsed by Marvel or Sony Pictures.
