@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Miles Morales",
+        "earth": "Earth-1610",
+        "about": "",
+        "panel":1
+    },
+    {
+        "name":"Gwen Stacy",
+        "earth":"Earth-65",
+        "about":"",
+        "panel":2
+    },
+    {
+        "name":"Pavitra Prabhakar",
+        "earth":"Earth-50101",
+        "about":"",
+        "panel":3
+    },
+    {
+        "name":"Hobie Brown",
+        "earth":"Earth-138",
+        "about":"",
+        "panel":4
+    },
+    {
+        "name":"Spider-Cat",
+        "earth":"Earth-999",
+        "about":"",
+        "panel":5
+    },
+    {
+        "name":"Peter Parker [Spider-Man Noir]",
+        "earth":"Earth-90214",
+        "about":"",
+        "panel":6
+    }
+]
