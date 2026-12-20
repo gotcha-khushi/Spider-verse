@@ -61,9 +61,9 @@
     position:relative;
     margin:0 auto;
     z-index:0;
-    filter: brightness(1.08);
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 clamp(160px, 24vw, 320px));
-    mask-image: linear-gradient(to bottom, transparent 0, #000 clamp(160px, 24vw, 320px));
+    filter: brightness(1.18);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 30%, #000 70%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 30%, #000 70%, transparent 100%);
 }
 
 @media (max-width:768px) {
@@ -169,6 +169,7 @@
 
 .character-section {
     width:100%;
+    margin-top: clamp(32px, 5vh, 64px);
     padding:50px 4% 90px;
     background:linear-gradient(180deg, #090510 0%, rgba(9, 5, 16, 0) 8%, rgba(9, 5, 16, 0) 88%, #090510 100%),
                radial-gradient(ellipse 70% 58% at 50% 45%, #342357 0%, #24173e 65%, #090510 100%);
