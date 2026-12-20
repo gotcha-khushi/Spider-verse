@@ -20,7 +20,7 @@
 .home-masthead{
     position:relative;
     width:100%;
-    margin-top: clamp(-10000px, -10vw, -1px);
+    margin-top: clamp(-10000px, -1vw, -1px);
     padding: 0 0 12px;
     display:flex;
     flex-direction: column;
