@@ -69,7 +69,7 @@ npm run preview
 
 ## AI disclosure
 
-AI tools were used only to upscale the resolution of some images. The website's code, design and implementation were done by me.
+AI tools were used to upscale the resolution of some images and a lil bit of debugging.
 
 ## Credits
 
