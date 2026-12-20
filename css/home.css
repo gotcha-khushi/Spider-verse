@@ -31,7 +31,7 @@
 }
 
 .hometitle-image{
-    display: block;
+    display: block;     
     width:min(850px,92vw);
     height: auto;
     object-fit: contain;
@@ -237,6 +237,7 @@
     background-color: transparent;
     overflow:hidden;
     z-index:1;
+    cursor:pointer;
 }
 
 .panel-earth{
@@ -258,6 +259,22 @@
     object-position: bottom center;
     transform-origin: bottom center;
     z-index: 2;
+    scale: 1;
+    transition: transform 0.35s ease, filter 0.35s ease;
+}
+
+.panel-char.is-growing{
+    animation: character-grow 0.6s ease-in-out;
+}
+
+@keyframes character-grow {
+    0%, 100% {
+        scale: 1;
+    }
+
+    50% {
+        scale: 1.04;
+    }
 }
 
 .miles-character {
@@ -268,8 +285,15 @@
     transform: translateY(29%) scale(1.5);
 }
 
+.panel-4 .panel-char{ width:120%; top:4%; left:-10%;}
+
 .panel-6 .panel-earth { width: 150%; left: -40; right: auto; transform: translateX(var(--background-x)); object-position: center 90%; }
-.panel-6 .panel-char { transform: translate(-10%, 1%) scale(1.14); }
+.panel-6 .panel-char{
+     transform: translate(-10%, 1%) scale(1.14);
+     filter: drop-shadow(0 0 3px rgba(106, 109, 112, 0.342))
+             drop-shadow(0 0 7px rgba(164, 167, 172, 0.188))
+}
+  
 
 .panel-7 .panel-earth { width: 150%; left: 0; right: auto; transform: translateX(var(--background-x)); object-position: center 56%; }
 .panel-7 .panel-char { transform: translateY(2%) scale(1.05); }
@@ -423,4 +447,9 @@
     object-fit: cover;
     object-position: center;
     transform: none;
+}
+
+.panel-10 .panel-char,
+.panel-11 .panel-char {
+    transform-origin: center;
 }
