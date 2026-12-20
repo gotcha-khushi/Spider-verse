@@ -34,5 +34,35 @@
         "earth":"Earth-90214",
         "about":"",
         "panel":6
+    },
+    {
+        "name":"Miguel O'Hara",
+        "earth":"Earth-928",
+        "about":"",
+        "panel":7
+    },
+    {
+        "name":"Peter B.Parker",
+        "earth":"Earth-616B",
+        "about":"",
+        "panel":8
+    },
+    {
+        "name":"Peni Parker",
+        "earth":"Earth-14512",
+        "about":"",
+        "panel":9
+    },
+    {
+        "name":"Jessica Drew",
+        "earth":"Earth-332",
+        "about":"",
+        "panel":10
+    },
+    {
+        "name": "Peter Porker",
+        "earth": "Earth-8311",
+        "about":"",
+        "panel":11
     }
 ]
