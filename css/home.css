@@ -328,6 +328,7 @@
 }
 
 .panel-10{
+    --background-x: -60%;
     left:38.1%;
     top:82.06%;
     width:26.2%;
@@ -335,12 +336,14 @@
     clip-path:polygon(0% 0%,100% 20.2%,88.2% 100%,21.4% 100%);
 }
 
-.panel-10 .panel-earth {
-    object-position: 54% 48%;
-}
-
+.panel-10 .panel-earth,
 .panel-10 .panel-char {
-    transform: translate(-2%, -2%) scale(1.1);
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 40% 50%;
+    transform: none;
 }
 
 .panel-11{
