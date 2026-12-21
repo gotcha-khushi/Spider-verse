@@ -6,9 +6,59 @@ const loadingProgress = document.querySelector(".loading-progress");
 
 const comicPage = document.querySelector(".comic-page");
 const characterImages = Array.from(document.querySelectorAll(".panel-char"));
+const characterFocus = document.querySelector(".character-focus");
 const characterAlphaMaps = new WeakMap();
 const characterStates = new WeakMap();
 let hoveredCharacter = null;
+
+const openCharacterFocus = (panel) => {
+    if (!(characterFocus instanceof HTMLDialogElement)) return;
+
+    const earth = panel.querySelector(".panel-earth");
+    const character = panel.querySelector(".panel-char");
+    const focusEarth = characterFocus.querySelector(".character-focus-earth");
+    const focusCharacter = characterFocus.querySelector(".character-focus-character");
+    const focusTitle = characterFocus.querySelector(".character-focus-title");
+    if (!earth || !character || !focusEarth || !focusCharacter || !focusTitle) return;
+
+    focusEarth.src = earth.currentSrc || earth.src;
+    focusCharacter.src = character.currentSrc || character.src;
+    focusCharacter.alt = character.alt;
+    focusTitle.textContent = character.alt;
+    characterFocus.showModal();
+    document.documentElement.classList.add("is-character-focused");
+    document.body.classList.add("is-character-focused");
+};
+
+document.querySelectorAll("[data-focus-character]").forEach((panel) => {
+    panel.addEventListener("click", () => openCharacterFocus(panel));
+    panel.addEventListener("keydown", (event) => {
+        if (event.key !== "Enter" && event.key !== " ") return;
+        event.preventDefault();
+        openCharacterFocus(panel);
+    });
+});
+
+characterFocus?.querySelector(".character-focus-close")?.addEventListener("click", () => {
+    if (characterFocus instanceof HTMLDialogElement) characterFocus.close();
+});
+
+characterFocus?.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || !(characterFocus instanceof HTMLDialogElement)) return;
+    event.preventDefault();
+    characterFocus.close();
+});
+
+characterFocus?.addEventListener("click", (event) => {
+    if (event.target === characterFocus && characterFocus instanceof HTMLDialogElement) {
+        characterFocus.close();
+    }
+});
+
+characterFocus?.addEventListener("close", () => {
+    document.documentElement.classList.remove("is-character-focused");
+    document.body.classList.remove("is-character-focused");
+});
 
 const prepareCharacterAlphaMap = (image) => {
     if (!image.complete || image.naturalWidth === 0) return;
