@@ -27,18 +27,40 @@
 
 .character-focus-earth {
     position: absolute;
+    z-index: 1;
     inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center;
+    clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%);
     animation: focus-background-expand 850ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.character-focus::before,
+.character-focus::after {
+    position: absolute;
+    z-index: 3;
+    inset: 0;
+    background: #fff;
+    content: "";
+    pointer-events: none;
+    animation: focus-background-expand 850ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.character-focus::before {
+    clip-path: polygon(8% 0, calc(8% + 5px) 0, 5px 100%, 0 100%);
+}
+
+.character-focus::after {
+    clip-path: polygon(100% 0, calc(100% - 5px) 0, calc(92% - 5px) 100%, 92% 100%);
 }
 
 .character-focus-character {
     position: absolute;
+    z-index: 2;
     bottom: 0;
-    left: 15%;
+    left: 50%;
     width: min(52vw, 76vh);
     height: 94%;
     object-fit: contain;
@@ -48,29 +70,9 @@
     animation: focus-character-enter 950ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
 }
 
-.character-focus-border {
-    position: absolute;
-    z-index: 1;
-    left: 0;
-    width: 100%;
-    height: clamp(10px, 2vh, 20px);
-    background: #090510;
-    box-shadow: 0 0 0 2px #f000a8, 0 0 18px rgba(240, 0, 168, 0.6);
-}
-
-.character-focus-border--top {
-    top: 0;
-    clip-path: polygon(0 0, 100% 0, 100% 75%, 79% 100%, 54% 70%, 32% 100%, 0 65%);
-}
-
-.character-focus-border--bottom {
-    bottom: 0;
-    clip-path: polygon(0 35%, 21% 0, 46% 30%, 68% 0, 100% 35%, 100% 100%, 0 100%);
-}
-
 .character-focus-close {
     position: absolute;
-    z-index: 2;
+    z-index: 4;
     top: clamp(20px, 4vh, 40px);
     right: clamp(20px, 4vw, 48px);
     display: grid;
@@ -113,9 +115,9 @@ body.is-character-focused {
         transform: translateX(-50%) scale(0.8);
     }
     to {
-        left: 15%;
+        left: 22.8%;
         opacity: 1;
-        transform: translateX(-50%) scale(1);
+        transform: translateX(-50%) scale(1.1);
     }
 }
 
@@ -125,7 +127,7 @@ body.is-character-focused {
     }
 
     .character-focus-character {
-        left: 20%;
+        left: 30%;
         width: min(72vw, 68vh);
     }
 
@@ -136,7 +138,7 @@ body.is-character-focused {
             transform: translateX(-50%) scale(0.8);
         }
         to {
-            left: 20%;
+            left: 0%;
             opacity: 1;
             transform: translateX(-50%) scale(1);
         }
@@ -144,6 +146,8 @@ body.is-character-focused {
 }
 
 @media (prefers-reduced-motion: reduce) {
+    .character-focus::before,
+    .character-focus::after,
     .character-focus-earth,
     .character-focus-character {
         animation-duration: 1ms;
