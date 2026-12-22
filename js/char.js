@@ -1,18 +1,51 @@
 const characterFocus = document.querySelector(".character-focus");
+let characterData = [];
 
-const openCharacterFocus = (panel) => {
+const characterDataUrl = `${import.meta.env.BASE_URL}data/chardata.json`;
+
+const characterDataPromise = fetch(characterDataUrl)
+    .then((response) => {
+        if (!response.ok) {
+            throw new Error(`Could not load character data (${response.status})`);
+        }
+        return response.json();
+    })
+    .then((characters) => {
+        characterData = Array.isArray(characters) ? characters : [];
+        return characterData;
+    })
+    .catch((error) => {
+        console.error(error);
+        return [];
+    });
+
+const openCharacterFocus = async (panel) => {
     if (!(characterFocus instanceof HTMLDialogElement)) return;
 
     const earth = panel.querySelector(".panel-earth");
-    const character = panel.querySelector(".panel-char");
+    const sourceCharacter = panel.querySelector(".panel-char");
     const focusEarth = characterFocus.querySelector(".character-focus-earth");
     const focusCharacter = characterFocus.querySelector(".character-focus-character");
-    if (!earth || !character || !focusEarth || !focusCharacter) return;
+    if (!earth || !sourceCharacter || !focusEarth || !focusCharacter) return;
 
     focusEarth.src = earth.currentSrc || earth.src;
-    focusCharacter.src = character.currentSrc || character.src;
-    focusCharacter.alt = character.alt;
-    characterFocus.setAttribute("aria-label", `${character.alt} expanded view`);
+    focusCharacter.src = sourceCharacter.currentSrc || sourceCharacter.src;
+    focusCharacter.alt = sourceCharacter.alt;
+    characterFocus.setAttribute("aria-label", `${sourceCharacter.alt} expanded view`);
+
+    const panelClass = Array.from(panel.classList).find((className) =>
+        /^panel-\d+$/.test(className)
+    );
+    const panelNumber = panelClass ? Number(panelClass.replace("panel-", "")) : null;
+    await characterDataPromise;
+    const character = characterData.find((entry) => entry.panel === panelNumber);
+
+    if (character) {
+        characterFocus.querySelector(".focus-earth-number").textContent = character.earth;
+        characterFocus.querySelector(".focus-character-name").textContent = character.name;
+        characterFocus.querySelector(".focus-character-about").textContent = character.about;
+    }
+
     characterFocus.showModal();
     document.documentElement.classList.add("is-character-focused");
     document.body.classList.add("is-character-focused");

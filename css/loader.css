@@ -41,7 +41,7 @@ body.is-loading {
 .laoding-indicator p {
     margin: 0;
     color:rgba(255,255,255,0.75);
-    font-family: "Jsot",sans-serif;
+    font-family: "Michroma",sans-serif;
     font-size: 0.7rem;
     letter-spacing:3px;
     text-align:center;

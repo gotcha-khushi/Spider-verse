@@ -1,7 +1,18 @@
-* {
+@font-face {
+    font-family: "Michroma";
+    src: url("../fonts/font/Michroma/Michroma-Regular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
+*,
+*::before,
+*::after {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    font-family: "Michroma", sans-serif;
 }
 
 html,

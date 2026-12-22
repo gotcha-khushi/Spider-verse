@@ -1,0 +1,68 @@
+[
+    {
+        "name": "Miles Morales",
+        "earth": "Earth-1610",
+        "about": "A Brooklyn kid who loves graffiti and definitely wasn't supposed to get bit. He has invisibility and venom blasts, and improvises his way through fights he's technically outmatched in. He stepped in after his Peter died fighting Kingpin, only to learn he's an anomaly and go on the run from the whole Spider Society to save his dad.",
+        "panel": 1
+    },
+    {
+        "name": "Gwen Stacy",
+        "earth": "Earth-65",
+        "about": "After losing her best friend Peter Parker, Gwen keeps everyone at a distance, afraid of getting close to anyone again. She's a drummer for the Mary Janes, but her life gets complicated when her father starts hunting for Spider-Woman, unaware that she's his daughter. After revealing her identity and losing her place at home, she joins the Spider Society.",
+        "panel": 2
+    },
+    {
+        "name": "Pavitra Prabhakar",
+        "earth": "Earth-50101",
+        "about": "Mumbattan's very own Spider-Man. He's got impeccable hair, a quick wit, and absolutely no patience for people who call it \"chai tea\". Only six months into being Spider-Man, he makes the job look effortless until the Spot tears open the collider in Mumbattan.",
+        "panel": 3
+    },
+    {
+        "name": "Hobie Brown",
+        "earth": "Earth-138",
+        "about": "Hobie hates authority and the Spider Society, and would rather do things his own way. He mostly sticks around to pocket spare tech, annoy Miguel, and look out for Miles. He secretly built a portal watch from stolen Society parts and helped Miles escape.",
+        "panel": 4
+    },
+    {
+        "name": "Spider-Cat",
+        "earth": "Earth-999",
+        "about": "Nobody really knows where this furball came from, but she has earned her place among the Spider-People.",
+        "panel": 5
+    },
+    {
+        "name": "Spider-Man Noir",
+        "earth": "Earth-90214",
+        "about": "A black-and-white vigilante from a world of shadows and secrets. Peter Parker Noir fights criminals with grit, strength, and an old-fashioned sense of duty.",
+        "panel": 6
+    },
+    {
+        "name": "Miguel O'Hara",
+        "earth": "Earth-928",
+        "about": "Genetically modified Spider-Man from 2099 with claws, fangs, and very little patience. Miguel runs the Spider Society and is convinced that every wrong move can erase a reality. Guilt over the people he has lost makes him ruthless about protecting canon events.",
+        "panel": 7
+    },
+    {
+        "name": "Peter B. Parker",
+        "earth": "Earth-616B",
+        "about": "Peter wears sweatpants under his suit and has been doing this job for more than twenty years. He was barely holding his life together until Miles brought him back into action as a mentor, and eventually a dad.",
+        "panel": 8
+    },
+    {
+        "name": "Peni Parker",
+        "earth": "Earth-14512",
+        "about": "Peni pilots the SP//dr mech through a psychic link with a radioactive spider. She took over the suit after her father died and helped Miles stop Kingpin before later returning to help track him down.",
+        "panel": 9
+    },
+    {
+        "name": "Jessica Drew",
+        "earth": "Earth-332",
+        "about": "Jessica rides her motorcycle straight through interdimensional messes while pregnant. She works as Miguel's right hand and is one of the adults keeping the Spider Society together.",
+        "panel": 10
+    },
+    {
+        "name": "Peter Porker",
+        "earth": "Earth-8311",
+        "about": "Peter started out as a spider, was bitten by a radioactive pig, and became Spider-Ham. He pulls giant mallets from nowhere and fights by cartoon logic.",
+        "panel": 11
+    }
+]

@@ -37,25 +37,6 @@
     animation: focus-background-expand 850ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
 }
 
-.character-focus::before,
-.character-focus::after {
-    position: absolute;
-    z-index: 3;
-    inset: 0;
-    background: #fff;
-    content: "";
-    pointer-events: none;
-    animation: focus-background-expand 850ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
-}
-
-.character-focus::before {
-    clip-path: polygon(8% 0, calc(8% + 5px) 0, 5px 100%, 0 100%);
-}
-
-.character-focus::after {
-    clip-path: polygon(100% 0, calc(100% - 5px) 0, calc(92% - 5px) 100%, 92% 100%);
-}
-
 .character-focus-character {
     position: absolute;
     z-index: 2;
@@ -79,12 +60,26 @@
     width: 44px;
     aspect-ratio: 1;
     place-items: center;
-    border: 1px solid #08d9ff;
-    background: rgba(9, 5, 16, 0.8);
+    border: 2px solid #f000a8;
+    background: linear-gradient(145deg, #27052f 0%, #10051d 75%);
     color: #fff;
     cursor: pointer;
     font-size: 2rem;
     line-height: 1;
+    box-shadow:
+        3px 3px 0 #08d9ff,
+        6px 6px 0 rgba(240, 0, 168, 0.75),
+        0 0 16px rgba(240, 0, 168, 0.2);
+    transition: background 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.character-focus-close:hover {
+    background: linear-gradient(145deg, #45104d 0%, #1c0b2d 75%);
+    box-shadow:
+        4px 4px 0 #08d9ff,
+        7px 7px 0 rgba(240, 0, 168, 0.85),
+        0 0 20px rgba(240, 0, 168, 0.35);
+    transform: translate(-1px, -1px);
 }
 
 .character-focus-close:focus-visible {
@@ -115,7 +110,7 @@ body.is-character-focused {
         transform: translateX(-50%) scale(0.8);
     }
     to {
-        left: 22.8%;
+        left: 22.6%;
         opacity: 1;
         transform: translateX(-50%) scale(1.1);
     }
@@ -146,10 +141,182 @@ body.is-character-focused {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .character-focus::before,
-    .character-focus::after,
     .character-focus-earth,
     .character-focus-character {
         animation-duration: 1ms;
+    }
+}
+
+/* SPIDER-VERSE COMIC PANELS */
+
+.character-focus-info {
+    position: absolute;
+    z-index: 4;
+    top: 13%;
+    right: 5%;
+    width: 37%;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.focus-earth-panel,
+.focus-about-panel {
+    position: relative;
+    color: #fff;
+    background: linear-gradient(145deg, #27052f 0%, #10051d 75%);
+    border: 2px solid #f000a8;
+    box-shadow:
+        5px 5px 0 #08d9ff,
+        9px 9px 0 rgba(240, 0, 168, 0.75),
+        0 0 22px rgba(240, 0, 168, 0.2);
+    overflow: hidden;
+}
+
+.focus-earth-panel {
+    display: flex;
+    align-items: center;
+    width: 340px;
+    height: 80px;
+    min-width: 0;
+    padding: 10px 24px;
+    transform: rotate(-2deg);
+}
+
+.focus-about-panel {
+    padding: 22px 30px 24px;
+    transform: rotate(1deg);
+}
+
+.focus-earth-panel::after,
+.focus-about-panel::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background:
+        repeating-linear-gradient(
+            to bottom,
+            transparent 0,
+            transparent 3px,
+            rgba(255, 255, 255, 0.045) 4px
+        ),
+        radial-gradient(rgba(255, 255, 255, 0.3) 1px, transparent 1.5px);
+    background-size: 100% 100%, 7px 7px;
+    opacity: 0.35;
+}
+
+.focus-earth-number,
+.focus-character-name,
+.focus-character-about {
+    position: relative;
+    z-index: 1;
+    font-family: "Michroma", sans-serif;
+}
+
+.focus-earth-number {
+    margin: 0;
+    font-size: clamp(1.2rem, 2.2vw, 2rem);
+    font-weight: 400;
+    color: #fff;
+    white-space: nowrap;
+    text-shadow:
+        -2px 0 #08d9ff,
+        2px 0 #f000a8;
+    animation: text-glitch 4s infinite;
+}
+
+.focus-character-name {
+    margin: 6px 0 10px;
+    font-size: clamp(1rem, 2.25vw, 2.2rem);
+    line-height: 1.2;
+    font-weight: 400;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: #fff;
+    text-shadow:
+        -2px 0 #08d9ff,
+        2px 0 #f000a8;
+    animation: text-glitch 4s infinite;
+}
+
+.focus-divider {
+    position: relative;
+    z-index: 1;
+    width: 70px;
+    height: 4px;
+    margin: 12px 0;
+    background: #f000a8;
+    box-shadow: 3px 0 #08d9ff;
+}
+
+.focus-character-about {
+    max-width: 48ch;
+    margin: 0;
+    font-size: clamp(0.7rem, 1vw, 0.9rem);
+    line-height: 1.7;
+    letter-spacing: 0.3px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+@keyframes text-glitch {
+    0%, 91%, 94%, 100% {
+        transform: translateX(0);
+        text-shadow:
+            -2px 0 #08d9ff,
+            2px 0 #f000a8;
+    }
+    92% {
+        transform: translateX(2px);
+        text-shadow:
+            -4px 0 #08d9ff,
+            3px 0 #f000a8;
+    }
+    93% {
+        transform: translateX(-2px);
+        text-shadow:
+            3px 0 #08d9ff,
+            -3px 0 #f000a8;
+    }
+}
+
+@media (max-width: 700px) {
+    .character-focus-info {
+        top: 12%;
+        right: 3%;
+        width: 53%;
+        gap: 18px;
+    }
+
+    .focus-earth-panel {
+        min-width: 0;
+        padding: 9px 13px;
+    }
+
+    .focus-about-panel {
+        padding: 14px;
+    }
+
+    .focus-character-name {
+        font-size: clamp(0.62rem, 3vw, 1rem);
+        line-height: 1.2;
+    }
+
+    .focus-character-about {
+        font-size: 0.65rem;
+        line-height: 1.7;
+    }
+
+    .focus-earth-number {
+        font-size: 1rem;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .focus-earth-number,
+    .focus-character-name {
+        animation: none;
     }
 }

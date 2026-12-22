@@ -1,22 +1,6 @@
 html{scroll-behavior:smooth;
     scroll-padding-top: 30px;}
 
-@font-face {
-    font-family: "Jost";
-    src: url("../fonts/Jost/static/Jost-Regular.ttf") format("truetype");
-    font-style: normal;
-    font-weight: 400;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: "Jost";
-    src: url("../fonts/Jost/static/Jost-Italic.ttf") format("truetype");
-    font-style: italic;
-    font-weight: 400;
-    font-display: swap;
-}
-
 .home{
     position:relative;
     isolation:isolate;
@@ -51,7 +35,7 @@ html{scroll-behavior:smooth;
 .masthead-label{
     margin-top:-8px;
     color: rgba(255,255,255,0.65);
-    font-family:"Jost", sans-serif;
+    font-family:"Michroma", sans-serif;
     font-size:0.65rem;
     font-weight: 700;
     letter-spacing: 5px;
@@ -97,7 +81,7 @@ html{scroll-behavior:smooth;
     align-items:center;
     justify-content:center;
     padding:15px 28px;
-    font-family:"Jost", sans-serif;
+    font-family:"Michroma", sans-serif;
     font-style:italic;
     border:1px solid #f000a8;
     background:#090611;
@@ -257,7 +241,7 @@ html{scroll-behavior:smooth;
 .hero-footer {
     max-width:70ch;
     margin:0 auto;
-    font-family:"Jost", sans-serif;
+    font-family:"Michroma", sans-serif;
     font-size:clamp(1.125rem, 2vw, 1.5rem);
     line-height:1.6;
     text-align:center;
@@ -278,7 +262,7 @@ html{scroll-behavior:smooth;
 .character-title {
     margin-bottom: 8px;
     color: #ffffff;
-    font-family: "Jost", sans-serif;
+    font-family: "Michroma", sans-serif;
     font-size: clamp(1.75rem, 4vw, 3rem);
     font-weight: 800;
     letter-spacing: 0.08em;
@@ -289,7 +273,7 @@ html{scroll-behavior:smooth;
 .character-subtitle {
     margin: 0 0 28px;
     color: rgba(255, 255, 255, 0.78);
-    font-family: "Jost", sans-serif;
+    font-family: "Michroma", sans-serif;
     font-size: clamp(1.2rem, 2vw, 1.5rem);
     text-align: center;
 }
