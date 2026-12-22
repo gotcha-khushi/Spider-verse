@@ -31,6 +31,11 @@ const openCharacterFocus = async (panel) => {
     focusEarth.src = earth.currentSrc || earth.src;
     focusCharacter.src = sourceCharacter.currentSrc || sourceCharacter.src;
     focusCharacter.alt = sourceCharacter.alt;
+    if (sourceCharacter.dataset.focusSize) {
+        focusCharacter.dataset.focusSize = sourceCharacter.dataset.focusSize;
+    } else {
+        delete focusCharacter.dataset.focusSize;
+    }
     characterFocus.setAttribute("aria-label", `${sourceCharacter.alt} expanded view`);
 
     const panelClass = Array.from(panel.classList).find((className) =>

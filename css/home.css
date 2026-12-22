@@ -341,7 +341,11 @@ html{scroll-behavior:smooth;
 }
 
 .miles-character {
-    transform: translate(-2%, 1%) scale(0.98);
+    transform: translate(-6%, 17%) scale(1.4);
+}
+
+.panel-2 .panel-char {
+    transform: translateY(16%)scale(1.3);
 }
 
 .cat-character {
