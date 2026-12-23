@@ -45,11 +45,15 @@ const openCharacterFocus = async (panel) => {
     await characterDataPromise;
     const character = characterData.find((entry) => entry.panel === panelNumber);
 
-    if (character) {
-        characterFocus.querySelector(".focus-earth-number").textContent = character.earth;
-        characterFocus.querySelector(".focus-character-name").textContent = character.name;
-        characterFocus.querySelector(".focus-character-about").textContent = character.about;
+    if (!character) {
+        console.error(`No character dat found for panel ${panelNumber}`);
+        return;
     }
+
+    characterFocus.querySelector(".focus-earth-number").textContent = character.earth;
+    characterFocus.querySelector(".focus-character-name").textContent = character.name;
+    characterFocus.querySelector(".focus-character-about").textContent = character.about;
+      
 
     characterFocus.showModal();
     document.documentElement.classList.add("is-character-focused");
