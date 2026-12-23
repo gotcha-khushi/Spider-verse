@@ -51,7 +51,13 @@ const openCharacterFocus = async (panel) => {
     }
 
     characterFocus.querySelector(".focus-earth-number").textContent = character.earth;
-    characterFocus.querySelector(".focus-character-name").textContent = character.name;
+    const isPavitra = sourceCharacter.dataset.focusSize === "pavitra";
+    const isNoir = sourceCharacter.dataset.focusSize === "noir";
+    characterFocus.querySelector(".focus-character-name").textContent =
+        isNoir ? "Peter Parker" : character.name;
+    const characterAlias = characterFocus.querySelector(".focus-character-alias");
+    characterAlias.textContent = isPavitra ? "[SPIDER-MAN INDIA]" : "[SPIDER-MAN NOIR]";
+    characterAlias.hidden = !isPavitra && !isNoir;
     characterFocus.querySelector(".focus-character-about").textContent = character.about;
       
 

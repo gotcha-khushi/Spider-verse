@@ -220,6 +220,10 @@ body.is-character-focused {
     gap: 28px;
 }
 
+.character-focus:has(.character-focus-character[data-focus-size="pavitra"]) .character-focus-info {
+    width: 45%;
+}
+
 .focus-earth-panel,
 .focus-about-panel {
     position: relative;
@@ -347,6 +351,10 @@ body.is-character-focused {
         right: 3%;
         width: 53%;
         gap: 18px;
+    }
+
+    .character-focus:has(.character-focus-character[data-focus-size="pavitra"]) .character-focus-info {
+        width: 65%;
     }
 
     .focus-earth-panel {
