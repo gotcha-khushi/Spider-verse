@@ -26,7 +26,7 @@ The homepage and comic-style character layout are implemented.
 
 Individual character information and Earth numbers have been added.
 
-The expanded character interaction is currently implemented for only some characters. The remaining character panels still need to be connected.
+The expanded character interaction is implemented.
 
 The Spider-Verse character quiz is planned but not implemented yet.
 
