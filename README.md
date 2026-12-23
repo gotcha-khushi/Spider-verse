@@ -18,6 +18,18 @@ I went with a comic-book-inspired layout to make the experience feel closer to r
 
 This is my first ship for this website and I'm planning to add more features to keep developing. There's still a lot I'd like to add, improve and experiment with as I continue working on it.
 
+
+## Current status
+This is an ongoing project, so not everything is implemented yet.
+
+The homepage and comic-style character layout are implemented.
+
+Individual character information and Earth numbers have been added.
+
+The expanded character interaction is currently implemented for only some characters. The remaining character panels still need to be connected.
+
+The Spider-Verse character quiz is planned but not implemented yet.
+
 ## Built with
 
 - HTML
