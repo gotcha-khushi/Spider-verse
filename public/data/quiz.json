@@ -1,0 +1,71 @@
+{
+    "questions": [
+        {
+            "id":"q1",
+            "question": "When everything suddenly goes wrong, what's your first instinct?",
+            "options":[
+                {
+                    "id":"a",
+                    "text": "Find an unsual solution nobody has considered.",
+                    "traits":["creative"]
+                },
+                {
+                    "id":"b",
+                    "text":"Make sure everyone is safe fisrt.",
+                    "traits":["empathetic"]
+                },
+                {
+                    "id":"c",
+                    "text":"Take control before things get worse.",
+                    "traits":["strategic"]
+                },
+                {
+                    "id":"d",
+                    "text":"Improvise and see where things go.",
+                    "traits":["independent"]
+                }
+            ]
+        },
+        {
+            "id": "q2",
+            "question": "What frustates you the most?",
+            "options":[
+                {
+                    "id": "a",
+                    "text": "People telling you what you can do and cannot do.",
+                    "traits": ["rebellious"]
+                },
+                {
+                    "id":"b",
+                    "text":"Being unable to help someone who needs you.",
+                    "traits":["empathetic"]
+                },
+                {
+                    "id":"c",
+                    "text":"Being misunderstood by people close to you.",
+                    "traits": ["independent","resilient"]
+                },
+                {
+                    "id":"d",
+                    "text":"Having no control over what happens next.",
+                    "traits":["strategic"]
+                }
+            ]
+        },
+        {
+            "id":"q3",
+            "question":"You're given a responsibily you never asked for. What do you do?",
+            "options": [
+                {
+                    "id":"a",
+                    "text":"Accept it, even if I'm not ready.",
+                    "traits":["resilient"]
+                },
+                {
+                    "id":"b",
+                    "text": ""
+                }
+            ]
+        }
+    ]
+}
