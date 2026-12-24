@@ -91,3 +91,5 @@ Inspired by:
 - *Spider-Man: Across the Spider-Verse*
 
 This is an unofficial fan-made project. Spider-Man and all related characters and intellectual property belong to their respective owners. This project is not affiliated with or endorsed by Marvel or Sony Pictures.
+
+Third-party assets are not covered by the MIT License.
