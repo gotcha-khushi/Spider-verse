@@ -1,0 +1,213 @@
+{
+    "questions": [
+        {
+            "id":"q1",
+            "question": "When everything suddenly goes wrong, what's your first instinct?",
+            "options":[
+                {
+                    "id":"a",
+                    "text": "Find an unsual solution nobody has considered.",
+                    "traits":["creative"]
+                },
+                {
+                    "id":"b",
+                    "text":"Make sure everyone is safe fisrt.",
+                    "traits":["empathetic"]
+                },
+                {
+                    "id":"c",
+                    "text":"Take control before things get worse.",
+                    "traits":["strategic"]
+                },
+                {
+                    "id":"d",
+                    "text":"Improvise and see where things go.",
+                    "traits":["independent"]
+                }
+            ]
+        },
+        {
+            "id": "q2",
+            "question": "What frustates you the most?",
+            "options":[
+                {
+                    "id": "a",
+                    "text": "People telling you what you can do and cannot do.",
+                    "traits": ["rebellious"]
+                },
+                {
+                    "id":"b",
+                    "text":"Being unable to help someone who needs you.",
+                    "traits":["empathetic"]
+                },
+                {
+                    "id":"c",
+                    "text":"Being misunderstood by people close to you.",
+                    "traits": ["independent","resilient"]
+                },
+                {
+                    "id":"d",
+                    "text":"Having no control over what happens next.",
+                    "traits":["strategic"]
+                }
+            ]
+        },
+        {
+            "id":"q3",
+            "question":"You're given a responsibily you never asked for. What do you do?",
+            "options": [
+                {
+                    "id":"a",
+                    "text":"Accept it, even if I'm not ready.",
+                    "traits":["resilient"]
+                },
+                {
+                    "id":"b",
+                    "text": "Question why I should have to carry it.",
+                    "traits": ["rebellious"]
+                },
+                {
+                    "id": "c",
+                    "text": "Try to find my own way of handling it.",
+                    "traits": ["idependent","creative"]
+                },
+                {
+                    "id": "d",
+                    "text": "Take time to understand what I'm getting into.",
+                    "traits": ["stratergic"]
+                }
+            ]
+        },
+        {
+            "id":"q4",
+            "question": "Which sounds more like you?",
+            "options": [
+                {
+                    "id":"a",
+                    "text": "I think differently from most people.",
+                    "traits": ["creative"]
+                },
+                {
+                    "id": "b",
+                    "text": "I care more than I let people know.",
+                    "trait":["empathetic"]
+                },
+                {
+                    "id": "c",
+                    "text": "I prefer doing things my own way.",
+                    "trait": ["independent"]
+                },
+                {
+                    "id":"d",
+                    "text":"I keep going even when things get difficult.",
+                    "traits": ["resilient"]
+                }
+            ]
+        },
+        {
+            "id": "q5",
+            "question":"Your team is stuck on a problem. What roledo you take?",
+            "options":[
+                {
+                    "id": "a",
+                    "text":"The one who comes up with unexpected ideas.",
+                    "traits":["creative"]
+                },
+                {
+                    "id": "b",
+                    "text": "The one who keeeps everyone together.",
+                    "traits":["empathetic"]
+                },
+                {
+                    "id": "c",
+                    "text":"The one who questions the plan.",
+                    "traits": ["rebellious"]
+                },
+                {
+                    "id":"d",
+                    "text": " The one who makes sure the plan actually works.",
+                    "traits": ["stratergic"]
+                }
+            ]
+        },
+        {
+            "id":"q6",
+            "question": "What would you do if you had to restart over somewhere completely new?",
+            "options": [
+                {
+                    "id": "a",
+                    "text":"Explore and make the most of it.",
+                    "traits":["independent"]
+                },
+                {
+                    "id": "b",
+                    "text": "Find people I can connect with",
+                    "traits":["empathetic"]
+                },
+                {
+                    "id": "c",
+                    "text": "Keep my distance until I can understand things.",
+                    "traits": ["stratergic"]
+                },
+                {
+                    "id": "d",
+                    "text":"Build something that feels like my own.",
+                    "traits": ["creative","independent"]
+                }
+            ]
+        },
+        {
+            "id": "q7",
+            "question": "When someone underestimates you, how do you react?",
+            "options":[
+                {
+                    "id": "a",
+                    "text": "Let my actions speak.",
+                    "traits":["resilient"]
+                },
+                {
+                    "id":"b",
+                    "text": "Prove them wrong, even if it takes time.",
+                    "traits":["resilient","independent"]
+                },
+                {
+                    "id": "c",
+                    "text": "Challenge them directly.",
+                    "traits": ["rebellious"]
+                },
+                {
+                    "id": "d",
+                    "text": "Ignore them and focus on ehat matters.",
+                    "traits": ["stratergic"]
+                }
+            ]
+        },
+        {
+            "id": "q8",
+            "question": "What matters most to you?",
+            "options": [
+                {
+                    "id": "a",
+                    "text":"Being free to choose my own path.",
+                    "traits": ["independent"]
+                },
+                {
+                    "id": "b",
+                    "text":" Protecting the people I care about.",
+                    "traits":["emapthetic"] 
+                },
+                {
+                    "id": "c",
+                    "text": "Becoming someone I'm proud of.",
+                    "traits" : ["resilient"]
+                },
+                {
+                    "id":"d",
+                    "text": "Making a difference, even if nobody notices.",
+                    "traits": ["empathetic","stratergic"]
+                }
+            ]
+        }
+
+    ]
+}
