@@ -1,0 +1,58 @@
+{
+    "characters":[
+        {
+            "id": "miles",
+            "image":"",
+            "traits":["creative", "empathetic","resilient"],
+            "description":"You don't always have everything figured out, and that's okay. You'd rather do things your own way than spending your life trying to fit someone else's idea of who you should be. And when it comes to people you love, you show up. "
+        },
+        {
+            "id": "gwen",
+            "image":"",
+            "traits": ["independent","resilient","empathetic"],
+            "description": "You tend to keep people at a distance, not because you don't care, but caring has never been particularly easy for you. You'd rather handle things alone than risk letting someone down. Somewhere underneath all that independence, you still want to be understood. " 
+        },
+        {
+            "id":"hobie",
+            "image":"",
+            "traits":["rebellious","independent","empathetic"],
+            "description":"Rules have never really impressed you, especially when nobody can explain why they exist. You'd rather figure things out yourself than follow a path someone else picked for you. People might mistake your laid-back attitude for not caring, but you know exactly what matters to you."
+        },
+        {
+            "id":"miguel",
+            "image": "",
+            "traits": ["strategic","resilient","independent"],
+            "description":"You don't take decisions lightly. You like to know what you're getting into, and when something goes wrong, you're usually the one fixing things. Sometimes you take on more responsibility than you probably should."
+        },
+        {
+            "id":"pavitra",
+            "image":"",
+            "traits":["creative", "empathetic", "resilient"],
+            "description":"You have a way of making even ordinary days a little more interesting. You enjoy the good things in life, love being around people and probably make things look easier than they are. But when something matters, you know how to get serious. "
+        },
+        {
+            "id":"peter-b",
+            "image": "",
+            "traits":["empathetic","resilient","strategic"],
+            "description": "You've had your fair share of questionable decisions, awkward moments and days when absolutely nothing went to plan. You've got a sense of humour about it, though. You know life isn't perfect, and honestly, neither are you."
+        },
+        {
+            "id":"silk",
+            "image":"",
+            "traits":["independent","resilient","strategic"],
+            "description":"You like having your own space and doing things at your own pace. It takes a while for you to feel comfortable around new people, but once you do, there's a lot more to you than meets the eye. You don't let your past decide where you're going."
+        },
+        {
+            "id":"noir",
+            "image":"",
+            "traits":["strategic", "resilient","independent"],
+            "description":"You prefer facts over assumptions and actions over big speeches. You're a bit old-fashioned in some ways, have a dry sense of humor and tend to take your principles rather seriously. Not everything needs to be said out loud."
+        },
+        {
+            "id":"peni",
+            "image":"",
+            "traits":["creative","strategic","empathetic"],
+            "description":"You're curious, quick with technology and usually have about five ideas running through your head at once. You love the things you're passionate about, and when someone counts on you, you take that seriously."
+        }  
+    ]
+}

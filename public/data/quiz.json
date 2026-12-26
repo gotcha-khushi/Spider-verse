@@ -6,12 +6,12 @@
             "options":[
                 {
                     "id":"a",
-                    "text": "Find an unsual solution nobody has considered.",
+                    "text": "Find an unusual solution nobody has considered.",
                     "traits":["creative"]
                 },
                 {
                     "id":"b",
-                    "text":"Make sure everyone is safe fisrt.",
+                    "text":"Make sure everyone is safe first.",
                     "traits":["empathetic"]
                 },
                 {
@@ -28,7 +28,7 @@
         },
         {
             "id": "q2",
-            "question": "What frustates you the most?",
+            "question": "What frustrates you the most?",
             "options":[
                 {
                     "id": "a",
@@ -54,7 +54,7 @@
         },
         {
             "id":"q3",
-            "question":"You're given a responsibily you never asked for. What do you do?",
+            "question":"You're given a responsibility you never asked for. What do you do?",
             "options": [
                 {
                     "id":"a",
@@ -69,12 +69,12 @@
                 {
                     "id": "c",
                     "text": "Try to find my own way of handling it.",
-                    "traits": ["idependent","creative"]
+                    "traits": ["independent","creative"]
                 },
                 {
                     "id": "d",
                     "text": "Take time to understand what I'm getting into.",
-                    "traits": ["stratergic"]
+                    "traits": ["strategic"]
                 }
             ]
         },
@@ -90,12 +90,12 @@
                 {
                     "id": "b",
                     "text": "I care more than I let people know.",
-                    "trait":["empathetic"]
+                    "traits":["empathetic"]
                 },
                 {
                     "id": "c",
                     "text": "I prefer doing things my own way.",
-                    "trait": ["independent"]
+                    "traits": ["independent"]
                 },
                 {
                     "id":"d",
@@ -106,7 +106,7 @@
         },
         {
             "id": "q5",
-            "question":"Your team is stuck on a problem. What roledo you take?",
+            "question":"Your team is stuck on a problem. What role do you take?",
             "options":[
                 {
                     "id": "a",
@@ -115,7 +115,7 @@
                 },
                 {
                     "id": "b",
-                    "text": "The one who keeeps everyone together.",
+                    "text": "The one who keeps everyone together.",
                     "traits":["empathetic"]
                 },
                 {
@@ -125,8 +125,8 @@
                 },
                 {
                     "id":"d",
-                    "text": " The one who makes sure the plan actually works.",
-                    "traits": ["stratergic"]
+                    "text": "The one who makes sure the plan actually works.",
+                    "traits": ["strategic"]
                 }
             ]
         },
@@ -147,7 +147,7 @@
                 {
                     "id": "c",
                     "text": "Keep my distance until I can understand things.",
-                    "traits": ["stratergic"]
+                    "traits": ["strategic"]
                 },
                 {
                     "id": "d",
@@ -177,8 +177,8 @@
                 },
                 {
                     "id": "d",
-                    "text": "Ignore them and focus on ehat matters.",
-                    "traits": ["stratergic"]
+                    "text": "Ignore them and focus on what matters.",
+                    "traits": ["strategic"]
                 }
             ]
         },
@@ -194,7 +194,7 @@
                 {
                     "id": "b",
                     "text":" Protecting the people I care about.",
-                    "traits":["emapthetic"] 
+                    "traits":["empathetic"] 
                 },
                 {
                     "id": "c",
@@ -204,7 +204,7 @@
                 {
                     "id":"d",
                     "text": "Making a difference, even if nobody notices.",
-                    "traits": ["empathetic","stratergic"]
+                    "traits": ["empathetic","strategic"]
                 }
             ]
         }
