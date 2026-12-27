@@ -168,9 +168,14 @@ body.is-character-focused {
         inset: 8vh 0;
     }
 
+    .character-focus-earth {
+        object-fit: contain;
+        clip-path: none;
+    }
+
     .character-focus-character {
-        left: 30%;
-        width: min(72vw, 68vh);
+        left: 22.6%;
+        width: min(44vw, 60vh);
         --focus-character-scale: 1;
     }
 
@@ -186,6 +191,28 @@ body.is-character-focused {
         --focus-character-scale: 1.1;
     }
 
+    .character-focus-character[data-focus-size] {
+        --focus-character-scale: 1;
+    }
+
+    .character-focus-character:not([data-focus-size="jessica"]):not([data-focus-size="pork"]) {
+        left: 22.6%;
+        width: min(44vw, 60vh);
+    }
+
+    .character-focus-character[data-focus-size="pavitra"] {
+        bottom: 8%;
+    }
+
+    .character-focus-character[data-focus-size="miguel"] {
+        bottom: 18%;
+    }
+
+    .character-focus-character[data-focus-size="jessica"],
+    .character-focus-character[data-focus-size="pork"] {
+        object-fit: contain;
+    }
+
     @keyframes focus-character-enter {
         from {
             left: 68%;
@@ -193,7 +220,7 @@ body.is-character-focused {
             transform: translateX(-50%) scale(0.8);
         }
         to {
-            left: 0%;
+            left: 22.6%;
             opacity: 1;
             transform: translateX(-50%) scale(var(--focus-character-scale));
         }

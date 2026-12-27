@@ -188,6 +188,10 @@ html{scroll-behavior:smooth;
 }
 
 @media (max-width:700px) {
+    .home-actions {
+        top:40%;
+    }
+
     .home-btn {
         font-size:1rem;
     }
