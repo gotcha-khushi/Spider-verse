@@ -289,7 +289,7 @@ html{scroll-behavior:smooth;
 .character-section {
     width:100%;
     margin-top: clamp(32px, 5vh, 64px);
-    padding:50px 4% 90px;
+    padding:50px 4% clamp(160px, 18vh, 220px);
     background:linear-gradient(180deg, #090510 0%, rgba(9, 5, 16, 0) 8%, rgba(9, 5, 16, 0) 88%, #090510 100%),
                radial-gradient(ellipse 70% 58% at 50% 45%, #342357 0%, #24173e 65%, #090510 100%);
     display: flex;
@@ -307,6 +307,13 @@ html{scroll-behavior:smooth;
     letter-spacing: 0.08em;
     text-align: center;
     text-transform: uppercase;
+}
+
+.text-glitch-title {
+    text-shadow:
+        -2px 0 #08d9ff,
+        2px 0 #f000a8;
+    animation: text-glitch 4s infinite;
 }
 
 .character-subtitle {
