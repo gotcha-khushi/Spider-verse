@@ -17,7 +17,7 @@ I wanted to create something that captures a little bit of that feeling. So I de
 I went with a comic-book-inspired layout to make the experience feel closer to reading a Spider-Verse comic rather than browsing a regular movie website.
 
 
-Features
+## Features
 
 Comic-book-inspired homepage and character layout.
 
