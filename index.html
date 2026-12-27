@@ -9,6 +9,7 @@
             <link rel="stylesheet" href="css/style.css">
             <link rel="stylesheet" href="css/home.css">
             <link rel="stylesheet" href="css/char.css">
+            <link rel="stylesheet" href="css/quiz.css">
         <link rel="stylesheet" href="css/loader.css">
 
             <meta name="description" content="Explore the Spider-verse. Meet the Spider-People.">
@@ -151,12 +152,58 @@
                 </section>
 
                 <section id="quiz" class="quiz-section">
-                    <h2 class="character-title text-glitch-title">WHO ARE YOU IN SPIDERVERSE?</h2>
+                    <div class="quiz-intro" id="quiz-intro">
+                        <h2 class="character-title text-glitch-title">WHO ARE YOU IN SPIDER-VERSE?</h2>
+                        <p class="character-subtitle quiz-description">Do you want to know which Spider-Person you are? Take this quiz to find out.</p>
+                        <button class="home-btn home-btn-primary quiz-start-button" id="quiz-start-button" type="button">
+                            <span>TAKE THE QUIZ</span>
+                        </button>
+                    </div>
+
+                    <div class="quiz-game" id="quiz-game" hidden>
+                        <p class="quiz-status" id="quiz-status" role="status" aria-live="polite"></p>
+
+                        <div class="quiz-error" id="quiz-error" hidden>
+                            <p id="quiz-error-message" role="alert"></p>
+                            <button class="home-btn home-btn-secondary" id="quiz-retry-button" type="button">
+                                <span>TRY AGAIN</span>
+                            </button>
+                        </div>
+
+                        <div class="quiz-questionnaire" id="quiz-questionnaire" hidden>
+                            <div class="quiz-progress">
+                                <div class="quiz-progress-labels">
+                                    <p id="quiz-progress-label">QUESTION 1 OF 8</p>
+                                    <p id="quiz-progress-percent">0% COMPLETE</p>
+                                </div>
+                                <div class="quiz-progress-track" id="quiz-progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0">
+                                    <div class="quiz-progress-fill" id="quiz-progress-fill"></div>
+                                </div>
+                            </div>
+
+                            <div class="quiz-card">
+                                <p class="quiz-kicker" id="quiz-question-step">QUESTION 01</p>
+                                <h3 class="quiz-question" id="quiz-question" tabindex="-1"></h3>
+                                <div class="quiz-options" id="quiz-options"></div>
+                            </div>
+                        </div>
+
+                        <div class="quiz-result" id="quiz-result" aria-labelledby="quiz-result-name" hidden>
+                            <p class="quiz-kicker">YOUR SPIDER-PERSON IS</p>
+                            <h3 class="quiz-result-name text-glitch-title" id="quiz-result-name" tabindex="-1"></h3>
+                            <img class="quiz-result-image" id="quiz-result-image" alt="">
+                            <p class="quiz-result-description" id="quiz-result-description"></p>
+                            <button class="home-btn home-btn-primary quiz-retake-button" id="quiz-retake-button" type="button">
+                                <span>TAKE THE QUIZ AGAIN</span>
+                            </button>
+                        </div>
+                    </div>
                 </section>
 
             </main>
 
             <script type="module" src="js/char.js"></script>
             <script type="module" src="js/main.js"></script>
+            <script type="module" src="js/quiz.js"></script>
         </body>
     </html>
