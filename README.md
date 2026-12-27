@@ -16,19 +16,18 @@ I wanted to create something that captures a little bit of that feeling. So I de
 
 I went with a comic-book-inspired layout to make the experience feel closer to reading a Spider-Verse comic rather than browsing a regular movie website.
 
-This is my first ship for this website and I'm planning to add more features to keep developing. There's still a lot I'd like to add, improve and experiment with as I continue working on it.
 
+Features
 
-## Current status
-This is an ongoing project, so not everything is implemented yet.
+Comic-book-inspired homepage and character layout.
 
-The homepage and comic-style character layout are implemented.
+Individual character information and Earth numbers.
 
-Individual character information and Earth numbers have been added.
+Expanded character views with character details.
 
-The expanded character interaction is implemented.
+Interactive Spider-Verse personality quiz to find your matching Spider-Person.
 
-The Spider-Verse character quiz is planned but not implemented yet.
+Character artwork and details from different universes.
 
 ## Built with
 
